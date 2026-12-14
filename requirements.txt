@@ -3,12 +3,12 @@ coverage==7.17.2
 asgiref==3.13.0
 dj-database-url==3.1.2
 dj3-cloudinary-storage==0.0.6
-Django==6.1.2
+Django==6.1.4
 django-allauth==65.20.0
 django-crispy-forms==2.7
 django-summernote==0.8.20.0
 gunicorn==26.2.0
-oauthlib==4.0.0
+oauthlib==4.0.1
 psycopg2-binary==2.9.13
 PyJWT==2.15.1
 pylint-django==2.8.0
