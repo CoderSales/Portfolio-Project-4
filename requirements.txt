@@ -7,7 +7,7 @@ Django==6.1.4
 django-allauth==65.20.0
 django-crispy-forms==2.7
 django-summernote==0.8.20.0
-gunicorn==26.2.0
+gunicorn==27.0.1
 oauthlib==4.0.1
 psycopg2-binary==2.9.13
 PyJWT==2.15.1
